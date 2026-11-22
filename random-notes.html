@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.19">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -40,14 +40,15 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-445b8638c3d06994fee0907d791121c4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-48eea8e06ff06eb442a2daacfce5ac08.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -97,12 +98,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   </script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
@@ -138,19 +133,18 @@ window.Quarto = {
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top quarto-banner">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Alicia M. F. Key, PhD - Quantitative Notes</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -188,6 +182,7 @@ window.Quarto = {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -213,9 +208,9 @@ window.Quarto = {
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(24)</span></div><div class="category" data-category="YW5hbHlzaXM=">analysis <span class="quarto-category-count">(3)</span></div><div class="category" data-category="Y2hlbWlzdHJ5">chemistry <span class="quarto-category-count">(12)</span></div><div class="category" data-category="anVsaWE=">julia <span class="quarto-category-count">(11)</span></div><div class="category" data-category="bWF0aA==">math <span class="quarto-category-count">(10)</span></div><div class="category" data-category="cGh5c2ljcw==">physics <span class="quarto-category-count">(7)</span></div><div class="category" data-category="cG93ZXJiaQ==">powerbi <span class="quarto-category-count">(2)</span></div><div class="category" data-category="cHl0aG9u">python <span class="quarto-category-count">(7)</span></div><div class="category" data-category="cg==">r <span class="quarto-category-count">(3)</span></div><div class="category" data-category="c29sdWJpbGl0eQ==">solubility <span class="quarto-category-count">(2)</span></div><div class="category" data-category="c3Fs">sql <span class="quarto-category-count">(2)</span></div><div class="category" data-category="dGFibGVhdQ==">tableau <span class="quarto-category-count">(1)</span></div></div></div>
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(25)</span></div><div class="category" data-category="YW5hbHlzaXM=">analysis <span class="quarto-category-count">(3)</span></div><div class="category" data-category="Y2hlbWlzdHJ5">chemistry <span class="quarto-category-count">(12)</span></div><div class="category" data-category="anVsaWE=">julia <span class="quarto-category-count">(11)</span></div><div class="category" data-category="bWF0aA==">math <span class="quarto-category-count">(10)</span></div><div class="category" data-category="cGh5c2ljcw==">physics <span class="quarto-category-count">(7)</span></div><div class="category" data-category="cG93ZXJiaQ==">powerbi <span class="quarto-category-count">(2)</span></div><div class="category" data-category="cHl0aG9u">python <span class="quarto-category-count">(7)</span></div><div class="category" data-category="cg==">r <span class="quarto-category-count">(3)</span></div><div class="category" data-category="c29sdWJpbGl0eQ==">solubility <span class="quarto-category-count">(2)</span></div><div class="category" data-category="c3Fs">sql <span class="quarto-category-count">(2)</span></div><div class="category" data-category="dGFibGVhdQ==">tableau <span class="quarto-category-count">(1)</span></div></div></div>
 <!-- main -->
-<main class="content quarto-banner-title-block column-page-left" id="quarto-document-content">
+<main class="content quarto-banner-title-block column-page-left" id="quarto-document-content" tabindex="-1">
 
 
 
@@ -227,15 +222,42 @@ window.Quarto = {
 
 <div class="quarto-listing quarto-listing-container-default" id="listing-listing">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="anVsaWElMkNtYXRoJTJDY2hlbWlzdHJ5" data-listing-date-sort="1747807200000" data-listing-file-modified-sort="1794232450683" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="20" data-listing-word-count-sort="3881">
-<div class="thumbnail"><a href="./posts/strogatz-ex-7-3-2/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="0" data-listing-date-sort="1795330800000" data-listing-file-modified-sort="1795386782965" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="35" data-listing-word-count-sort="6830">
+<div class="thumbnail"><a href="./posts/aliciadata-finance-v-2-7/index.html" class="no-external-icon">
+
+<img loading="lazy" src="./posts/aliciadata-finance-v-2-7/thumbnail.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/aliciadata-finance-v-2-7/index.html" class="no-external-icon">AliciaData Finance Methods and Results v2.7.x</a>
+</h3>
+<div class="listing-description">
+<a href="./posts/aliciadata-finance-v-2-7/index.html" class="no-external-icon">
+This project investigates two related quantitative modeling problems:
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./posts/aliciadata-finance-v-2-7/index.html" class="no-external-icon">
+<div class="listing-date">
+Nov 22, 2026
+</div>
+<div class="listing-author">
+Alicia M. F. Key, PhD
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="1" data-categories="anVsaWElMkNtYXRoJTJDY2hlbWlzdHJ5" data-listing-date-sort="1747807200000" data-listing-file-modified-sort="1795355318923" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="20" data-listing-word-count-sort="3881">
+<div class="thumbnail"><a href="./posts/strogatz-ex-7-3-2/index.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/strogatz-ex-7-3-2/thumbnail.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/strogatz-ex-7-3-2/index.html" class="no-external">Julia: Strogatz Example 7.3.2</a>
+<a href="./posts/strogatz-ex-7-3-2/index.html" class="no-external-icon">Julia: Strogatz Example 7.3.2</a>
 </h3>
 <div class="listing-categories">
 
@@ -246,12 +268,14 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('Y2hlbWlzdHJ5'); return false;">chemistry</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/strogatz-ex-7-3-2/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/strogatz-ex-7-3-2/index.html" class="no-external-icon">
 Example 7.3.2 is an example system of oscillations in glycolysis. It demonstrates the Poincaré-Bendixson Theorem and shows that changes in the two parameters of the system…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/strogatz-ex-7-3-2/index.html" class="no-external">
+<a href="./posts/strogatz-ex-7-3-2/index.html" class="no-external-icon">
 <div class="listing-date">
 May 21, 2025
 </div>
@@ -261,15 +285,15 @@ Alicia M. F. Key, PhD
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="1" data-categories="anVsaWElMkNtYXRo" data-listing-date-sort="1747288800000" data-listing-file-modified-sort="1794232450683" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="13" data-listing-word-count-sort="2536">
-<div class="thumbnail"><a href="./posts/strogatz-fig-8-1-6/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="2" data-categories="anVsaWElMkNtYXRo" data-listing-date-sort="1747288800000" data-listing-file-modified-sort="1795355318925" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="13" data-listing-word-count-sort="2536">
+<div class="thumbnail"><a href="./posts/strogatz-fig-8-1-6/index.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/strogatz-fig-8-1-6/thumbnail.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/strogatz-fig-8-1-6/index.html" class="no-external">Julia: Strogatz Figure 8.1.6</a>
+<a href="./posts/strogatz-fig-8-1-6/index.html" class="no-external-icon">Julia: Strogatz Figure 8.1.6</a>
 </h3>
 <div class="listing-categories">
 
@@ -278,12 +302,14 @@ Alicia M. F. Key, PhD
 <div class="listing-category" onclick="window.quartoListingCategory('bWF0aA=='); return false;">math</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/strogatz-fig-8-1-6/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/strogatz-fig-8-1-6/index.html" class="no-external-icon">
 Figure 8.1.6 of Strogatz is an exmaple of a supercritical pitchfork, wherein a bifurcation happens that splits a single fixed point into 3 fixed points depending on the…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/strogatz-fig-8-1-6/index.html" class="no-external">
+<a href="./posts/strogatz-fig-8-1-6/index.html" class="no-external-icon">
 <div class="listing-date">
 May 15, 2025
 </div>
@@ -293,15 +319,15 @@ Alicia M. F. Key, PhD
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="2" data-categories="anVsaWElMkNtYXRo" data-listing-date-sort="1746856800000" data-listing-file-modified-sort="1794232450682" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="19" data-listing-word-count-sort="3699">
-<div class="thumbnail"><a href="./posts/strogatz-ex-7-1-2/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="3" data-categories="anVsaWElMkNtYXRo" data-listing-date-sort="1746856800000" data-listing-file-modified-sort="1795355318922" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="19" data-listing-word-count-sort="3699">
+<div class="thumbnail"><a href="./posts/strogatz-ex-7-1-2/index.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/strogatz-ex-7-1-2/thumbnail.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/strogatz-ex-7-1-2/index.html" class="no-external">Julia: Strogatz Example 7.1.2</a>
+<a href="./posts/strogatz-ex-7-1-2/index.html" class="no-external-icon">Julia: Strogatz Example 7.1.2</a>
 </h3>
 <div class="listing-categories">
 
@@ -310,12 +336,14 @@ Alicia M. F. Key, PhD
 <div class="listing-category" onclick="window.quartoListingCategory('bWF0aA=='); return false;">math</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/strogatz-ex-7-1-2/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/strogatz-ex-7-1-2/index.html" class="no-external-icon">
 This document builds on Strogatz’s Example 7.1.2 of the van der Pol equation.
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/strogatz-ex-7-1-2/index.html" class="no-external">
+<a href="./posts/strogatz-ex-7-1-2/index.html" class="no-external-icon">
 <div class="listing-date">
 May 10, 2025
 </div>
@@ -325,15 +353,15 @@ Alicia M. F. Key, PhD
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="3" data-categories="anVsaWElMkNtYXRo" data-listing-date-sort="1746597600000" data-listing-file-modified-sort="1794232450682" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="22" data-listing-word-count-sort="4216">
-<div class="thumbnail"><a href="./posts/strogatz-ch-06/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="4" data-categories="anVsaWElMkNtYXRo" data-listing-date-sort="1746597600000" data-listing-file-modified-sort="1795355318921" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="22" data-listing-word-count-sort="4216">
+<div class="thumbnail"><a href="./posts/strogatz-ch-06/index.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/strogatz-ch-06/thumbnail.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/strogatz-ch-06/index.html" class="no-external">Julia: Strogatz Chapter 06 Examples</a>
+<a href="./posts/strogatz-ch-06/index.html" class="no-external-icon">Julia: Strogatz Chapter 06 Examples</a>
 </h3>
 <div class="listing-categories">
 
@@ -342,12 +370,14 @@ Alicia M. F. Key, PhD
 <div class="listing-category" onclick="window.quartoListingCategory('bWF0aA=='); return false;">math</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/strogatz-ch-06/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/strogatz-ch-06/index.html" class="no-external-icon">
 Chapter 06 in Strogatz also has some great phase portraits. In this post, like the Strogatz Chapter 05 post, I reproduce the plots in code to understand them better.
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/strogatz-ch-06/index.html" class="no-external">
+<a href="./posts/strogatz-ch-06/index.html" class="no-external-icon">
 <div class="listing-date">
 May 7, 2025
 </div>
@@ -357,15 +387,15 @@ Alicia M. F. Key, PhD
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="4" data-categories="anVsaWElMkNtYXRo" data-listing-date-sort="1745647200000" data-listing-file-modified-sort="1794232450682" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="22" data-listing-word-count-sort="4217">
-<div class="thumbnail"><a href="./posts/strogatz-ch-05/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="5" data-categories="anVsaWElMkNtYXRo" data-listing-date-sort="1745647200000" data-listing-file-modified-sort="1795355318920" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="22" data-listing-word-count-sort="4217">
+<div class="thumbnail"><a href="./posts/strogatz-ch-05/index.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/strogatz-ch-05/thumbnail.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/strogatz-ch-05/index.html" class="no-external">Julia: Strogatz Ch. 05 Examples</a>
+<a href="./posts/strogatz-ch-05/index.html" class="no-external-icon">Julia: Strogatz Ch. 05 Examples</a>
 </h3>
 <div class="listing-categories">
 
@@ -374,12 +404,14 @@ Alicia M. F. Key, PhD
 <div class="listing-category" onclick="window.quartoListingCategory('bWF0aA=='); return false;">math</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/strogatz-ch-05/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/strogatz-ch-05/index.html" class="no-external-icon">
 Chapter 5 in Strogatz, 3rd edition has many great phase portraits! In this post, I seek to make similar phase portraits in Julia to enhance my understanding of the material.
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/strogatz-ch-05/index.html" class="no-external">
+<a href="./posts/strogatz-ch-05/index.html" class="no-external-icon">
 <div class="listing-date">
 Apr 26, 2025
 </div>
@@ -389,15 +421,15 @@ Alicia M. F. Key, PhD
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="5" data-categories="anVsaWElMkNtYXRo" data-listing-date-sort="1728108000000" data-listing-file-modified-sort="1794232450680" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="158">
-<div class="thumbnail"><a href="./posts/multivariate_normal_distribution/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="6" data-categories="anVsaWElMkNtYXRo" data-listing-date-sort="1728108000000" data-listing-file-modified-sort="1795355318878" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="158">
+<div class="thumbnail"><a href="./posts/multivariate_normal_distribution/index.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/multivariate_normal_distribution/contour.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/multivariate_normal_distribution/index.html" class="no-external">Julia: Multivariate Normal Distribution</a>
+<a href="./posts/multivariate_normal_distribution/index.html" class="no-external-icon">Julia: Multivariate Normal Distribution</a>
 </h3>
 <div class="listing-categories">
 
@@ -406,12 +438,14 @@ Alicia M. F. Key, PhD
 <div class="listing-category" onclick="window.quartoListingCategory('bWF0aA=='); return false;">math</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/multivariate_normal_distribution/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/multivariate_normal_distribution/index.html" class="no-external-icon">
 Plot of multivariate normal distribution.
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/multivariate_normal_distribution/index.html" class="no-external">
+<a href="./posts/multivariate_normal_distribution/index.html" class="no-external-icon">
 <div class="listing-date">
 Oct 5, 2024
 </div>
@@ -421,15 +455,15 @@ Alicia M. F. Key, PhD
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="6" data-categories="anVsaWElMkNtYXRo" data-listing-date-sort="1728021600000" data-listing-file-modified-sort="1794232450679" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="320">
-<div class="thumbnail"><a href="./posts/metropolis_basic/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="7" data-categories="anVsaWElMkNtYXRo" data-listing-date-sort="1728021600000" data-listing-file-modified-sort="1795355318870" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="320">
+<div class="thumbnail"><a href="./posts/metropolis_basic/index.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/metropolis_basic/draws.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/metropolis_basic/index.html" class="no-external">Julia: Metropolis Algorithm</a>
+<a href="./posts/metropolis_basic/index.html" class="no-external-icon">Julia: Metropolis Algorithm</a>
 </h3>
 <div class="listing-categories">
 
@@ -438,12 +472,14 @@ Alicia M. F. Key, PhD
 <div class="listing-category" onclick="window.quartoListingCategory('bWF0aA=='); return false;">math</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/metropolis_basic/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/metropolis_basic/index.html" class="no-external-icon">
 Draw random samples from a distribution with the classic Metropolis algorithm.
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/metropolis_basic/index.html" class="no-external">
+<a href="./posts/metropolis_basic/index.html" class="no-external-icon">
 <div class="listing-date">
 Oct 4, 2024
 </div>
@@ -453,15 +489,15 @@ Alicia M. F. Key, PhD
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="7" data-categories="anVsaWElMkNjaGVtaXN0cnk=" data-listing-date-sort="1727935200000" data-listing-file-modified-sort="1794232450679" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="226">
-<div class="thumbnail"><a href="./posts/mm_basic/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="8" data-categories="anVsaWElMkNjaGVtaXN0cnk=" data-listing-date-sort="1727935200000" data-listing-file-modified-sort="1795355318871" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="226">
+<div class="thumbnail"><a href="./posts/mm_basic/index.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/mm_basic/mm_curve.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/mm_basic/index.html" class="no-external">Julia: Michaelis-Menten Kinetics</a>
+<a href="./posts/mm_basic/index.html" class="no-external-icon">Julia: Michaelis-Menten Kinetics</a>
 </h3>
 <div class="listing-categories">
 
@@ -470,12 +506,14 @@ Alicia M. F. Key, PhD
 <div class="listing-category" onclick="window.quartoListingCategory('Y2hlbWlzdHJ5'); return false;">chemistry</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/mm_basic/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/mm_basic/index.html" class="no-external-icon">
 Basic Michaelis-Menten enzyme kinetics.
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/mm_basic/index.html" class="no-external">
+<a href="./posts/mm_basic/index.html" class="no-external-icon">
 <div class="listing-date">
 Oct 3, 2024
 </div>
@@ -485,15 +523,15 @@ Alicia M. F. Key, PhD
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="8" data-categories="anVsaWElMkNjaGVtaXN0cnk=" data-listing-date-sort="1727589600000" data-listing-file-modified-sort="1794232450677" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="676">
-<div class="thumbnail"><a href="./posts/connected_reversible_linear/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="9" data-categories="anVsaWElMkNjaGVtaXN0cnk=" data-listing-date-sort="1727589600000" data-listing-file-modified-sort="1795355318859" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="676">
+<div class="thumbnail"><a href="./posts/connected_reversible_linear/index.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/connected_reversible_linear/trajectory.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/connected_reversible_linear/index.html" class="no-external">Julia: Connected Reversible Linear Reaction Network Solver</a>
+<a href="./posts/connected_reversible_linear/index.html" class="no-external-icon">Julia: Connected Reversible Linear Reaction Network Solver</a>
 </h3>
 <div class="listing-categories">
 
@@ -502,12 +540,14 @@ Alicia M. F. Key, PhD
 <div class="listing-category" onclick="window.quartoListingCategory('Y2hlbWlzdHJ5'); return false;">chemistry</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/connected_reversible_linear/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/connected_reversible_linear/index.html" class="no-external-icon">
 This system is taken from 4.4. Connected Reversible Linear Reactions in [1]. I have rewritten the chemical equation to simplify the notation of the fluxes over the reactions.
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/connected_reversible_linear/index.html" class="no-external">
+<a href="./posts/connected_reversible_linear/index.html" class="no-external-icon">
 <div class="listing-date">
 Sep 29, 2024
 </div>
@@ -517,15 +557,15 @@ Alicia M. F. Key, PhD
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="9" data-categories="YW5hbHlzaXMlMkNzcWwlMkN0YWJsZWF1" data-listing-date-sort="1724047200000" data-listing-file-modified-sort="1794232450677" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="528">
-<div class="thumbnail"><a href="./posts/cafe-rewards/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="10" data-categories="YW5hbHlzaXMlMkNzcWwlMkN0YWJsZWF1" data-listing-date-sort="1724047200000" data-listing-file-modified-sort="1795355318858" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="528">
+<div class="thumbnail"><a href="./posts/cafe-rewards/index.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/cafe-rewards/customer_dashboard.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/cafe-rewards/index.html" class="no-external">Tableau, SQL: Cafe Rewards Analysis</a>
+<a href="./posts/cafe-rewards/index.html" class="no-external-icon">Tableau, SQL: Cafe Rewards Analysis</a>
 </h3>
 <div class="listing-categories">
 
@@ -536,12 +576,14 @@ Alicia M. F. Key, PhD
 <div class="listing-category" onclick="window.quartoListingCategory('dGFibGVhdQ=='); return false;">tableau</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/cafe-rewards/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/cafe-rewards/index.html" class="no-external-icon">
 Data that simulates the behavior of Cafe Rewards members over a 30-day period, including their transactions and responses to promotional offers.
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/cafe-rewards/index.html" class="no-external">
+<a href="./posts/cafe-rewards/index.html" class="no-external-icon">
 <div class="listing-date">
 Aug 19, 2024
 </div>
@@ -551,15 +593,15 @@ Alicia M. F. Key, PhD
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="10" data-categories="YW5hbHlzaXMlMkNzcWwlMkNwb3dlcmJp" data-listing-date-sort="1721455200000" data-listing-file-modified-sort="1794232450680" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="190">
-<div class="thumbnail"><a href="./posts/pizza-place/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="11" data-categories="YW5hbHlzaXMlMkNzcWwlMkNwb3dlcmJp" data-listing-date-sort="1721455200000" data-listing-file-modified-sort="1795355318912" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="190">
+<div class="thumbnail"><a href="./posts/pizza-place/index.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/pizza-place/pizza_place_03.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/pizza-place/index.html" class="no-external">PowerBI, SQL: Pizza Place</a>
+<a href="./posts/pizza-place/index.html" class="no-external-icon">PowerBI, SQL: Pizza Place</a>
 </h3>
 <div class="listing-categories">
 
@@ -570,17 +612,19 @@ Alicia M. F. Key, PhD
 <div class="listing-category" onclick="window.quartoListingCategory('cG93ZXJiaQ=='); return false;">powerbi</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/pizza-place/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/pizza-place/index.html" class="no-external-icon">
 
 
 <ul>
 <li>The goal of the project was to look at trends in traffic and revenue in the store and find menu items for potential removal to increase efficiency.</li>
 </ul>
 
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/pizza-place/index.html" class="no-external">
+<a href="./posts/pizza-place/index.html" class="no-external-icon">
 <div class="listing-date">
 Jul 20, 2024
 </div>
@@ -590,15 +634,15 @@ Alicia M. F. Key, PhD
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="11" data-categories="YW5hbHlzaXMlMkNwb3dlcmJp" data-listing-date-sort="1720072800000" data-listing-file-modified-sort="1794232450678" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="319">
-<div class="thumbnail"><a href="./posts/hospital-visits/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="12" data-categories="YW5hbHlzaXMlMkNwb3dlcmJp" data-listing-date-sort="1720072800000" data-listing-file-modified-sort="1795355318868" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="319">
+<div class="thumbnail"><a href="./posts/hospital-visits/index.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/hospital-visits/hospital_visits_01.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/hospital-visits/index.html" class="no-external">PowerBI: Hospital Visits</a>
+<a href="./posts/hospital-visits/index.html" class="no-external-icon">PowerBI: Hospital Visits</a>
 </h3>
 <div class="listing-categories">
 
@@ -607,12 +651,14 @@ Alicia M. F. Key, PhD
 <div class="listing-category" onclick="window.quartoListingCategory('cG93ZXJiaQ=='); return false;">powerbi</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/hospital-visits/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/hospital-visits/index.html" class="no-external-icon">
 You’ve been asked to build a high-level KPI report for the executive team, based on a subset of patient records. The purpose of the report is to give stakeholders visibility…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/hospital-visits/index.html" class="no-external">
+<a href="./posts/hospital-visits/index.html" class="no-external-icon">
 <div class="listing-date">
 Jul 4, 2024
 </div>
@@ -622,15 +668,15 @@ Alicia M. F. Key, PhD
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="12" data-categories="anVsaWElMkNwaHlzaWNzJTJDY2hlbWlzdHJ5" data-listing-date-sort="1711173600000" data-listing-file-modified-sort="1794232450679" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="12" data-listing-word-count-sort="2207">
-<div class="thumbnail"><a href="./posts/moldyn/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="13" data-categories="anVsaWElMkNwaHlzaWNzJTJDY2hlbWlzdHJ5" data-listing-date-sort="1711173600000" data-listing-file-modified-sort="1795355318872" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="12" data-listing-word-count-sort="2207">
+<div class="thumbnail"><a href="./posts/moldyn/index.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/moldyn/total-energy.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/moldyn/index.html" class="no-external">Julia: Molecular Dynamics of HCl</a>
+<a href="./posts/moldyn/index.html" class="no-external-icon">Julia: Molecular Dynamics of HCl</a>
 </h3>
 <div class="listing-categories">
 
@@ -641,12 +687,14 @@ Alicia M. F. Key, PhD
 <div class="listing-category" onclick="window.quartoListingCategory('Y2hlbWlzdHJ5'); return false;">chemistry</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/moldyn/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/moldyn/index.html" class="no-external-icon">
 Molecular dynamics models the motion of atoms within molecules using classical mechanics calculations. Molecular dynamics envisions atoms as balls on springs and calculates…<em></em><span class="math display"></span>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/moldyn/index.html" class="no-external">
+<a href="./posts/moldyn/index.html" class="no-external-icon">
 <div class="listing-date">
 Mar 23, 2024
 </div>
@@ -656,15 +704,15 @@ Alicia M. F. Key, PhD
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="13" data-categories="anVsaWElMkNtYXRo" data-listing-date-sort="1710828000000" data-listing-file-modified-sort="1794232450680" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="230">
-<div class="thumbnail"><a href="./posts/positive-and-negative-definite-matrices/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="14" data-categories="anVsaWElMkNtYXRo" data-listing-date-sort="1710828000000" data-listing-file-modified-sort="1795355318915" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="230">
+<div class="thumbnail"><a href="./posts/positive-and-negative-definite-matrices/index.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/positive-and-negative-definite-matrices/negative_definite.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/positive-and-negative-definite-matrices/index.html" class="no-external">Julia: Positive and Negative Definite Matrices</a>
+<a href="./posts/positive-and-negative-definite-matrices/index.html" class="no-external-icon">Julia: Positive and Negative Definite Matrices</a>
 </h3>
 <div class="listing-categories">
 
@@ -673,12 +721,14 @@ Alicia M. F. Key, PhD
 <div class="listing-category" onclick="window.quartoListingCategory('bWF0aA=='); return false;">math</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/positive-and-negative-definite-matrices/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/positive-and-negative-definite-matrices/index.html" class="no-external-icon">
 These functions implement the expression, which can calculate scalar quantities when given <code>x1</code> and <code>x2</code> components of a 2-element vector.
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/positive-and-negative-definite-matrices/index.html" class="no-external">
+<a href="./posts/positive-and-negative-definite-matrices/index.html" class="no-external-icon">
 <div class="listing-date">
 Mar 19, 2024
 </div>
@@ -688,15 +738,15 @@ Alicia M. F. Key, PhD
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="14" data-categories="cHl0aG9uJTJDbWF0aA==" data-listing-date-sort="1686722400000" data-listing-file-modified-sort="1794232450681" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2020">
-<div class="thumbnail"><a href="./posts/simple-gradient-descent/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="15" data-categories="cHl0aG9uJTJDbWF0aA==" data-listing-date-sort="1686722400000" data-listing-file-modified-sort="1795355318917" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2020">
+<div class="thumbnail"><a href="./posts/simple-gradient-descent/index.html" class="no-external-icon">
 
-<p class="card-img-top"><img loading='lazy' src="posts/simple-gradient-descent/index_files/figure-html/plot-target-and-initial-estimate-output-1.png"  class="thumbnail-image card-img"/></p>
+<p class="card-img-top"><img loading='lazy' src="posts\simple-gradient-descent\index_files\figure-html\plot-target-and-initial-estimate-output-1.png"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/simple-gradient-descent/index.html" class="no-external">Python: Simple Gradient Descent</a>
+<a href="./posts/simple-gradient-descent/index.html" class="no-external-icon">Python: Simple Gradient Descent</a>
 </h3>
 <div class="listing-categories">
 
@@ -705,12 +755,14 @@ Alicia M. F. Key, PhD
 <div class="listing-category" onclick="window.quartoListingCategory('bWF0aA=='); return false;">math</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/simple-gradient-descent/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/simple-gradient-descent/index.html" class="no-external-icon">
 This is a simple polynomial gradient descent. It is a naive implmentation that is not optimized or vectorized. It is meant to be a simple demo on how gradient descent can be…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/simple-gradient-descent/index.html" class="no-external">
+<a href="./posts/simple-gradient-descent/index.html" class="no-external-icon">
 <div class="listing-date">
 Jun 14, 2023
 </div>
@@ -720,15 +772,15 @@ Alicia M. F. Key, PhD
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="15" data-categories="ciUyQ21hdGg=" data-listing-date-sort="1672470000000" data-listing-file-modified-sort="1794232450678" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="13" data-listing-word-count-sort="2496">
-<div class="thumbnail"><a href="./posts/fftpipe/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="16" data-categories="ciUyQ21hdGg=" data-listing-date-sort="1672470000000" data-listing-file-modified-sort="1795355318861" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="13" data-listing-word-count-sort="2496">
+<div class="thumbnail"><a href="./posts/fftpipe/index.html" class="no-external-icon">
 
-<p class="card-img-top"><img loading='lazy' src="posts/fftpipe/index_files/figure-html/unnamed-chunk-3-1.png"  class="thumbnail-image card-img"/></p>
+<p class="card-img-top"><img loading='lazy' src="posts\fftpipe\index_files\figure-html\unnamed-chunk-3-1.png"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/fftpipe/index.html" class="no-external">R: FFT with fftpipe</a>
+<a href="./posts/fftpipe/index.html" class="no-external-icon">R: FFT with fftpipe</a>
 </h3>
 <div class="listing-categories">
 
@@ -737,12 +789,14 @@ Alicia M. F. Key, PhD
 <div class="listing-category" onclick="window.quartoListingCategory('bWF0aA=='); return false;">math</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/fftpipe/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/fftpipe/index.html" class="no-external-icon">
 <code>fftpipe</code> is a package of functions that wrap around the base R <code>fft()</code> function. The <code>fftpipe</code> package enables workflows around the <code>fft()</code> function that use the pipe (<code>%&gt;%</code>)…<code></code>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/fftpipe/index.html" class="no-external">
+<a href="./posts/fftpipe/index.html" class="no-external-icon">
 <div class="listing-date">
 Dec 31, 2022
 </div>
@@ -752,15 +806,15 @@ Alicia M. F. Key, PhD
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="16" data-categories="cHl0aG9uJTJDcGh5c2ljcyUyQ2NoZW1pc3RyeQ==" data-listing-date-sort="1662789600000" data-listing-file-modified-sort="1794232450678" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="408">
-<div class="thumbnail"><a href="./posts/lennard-jones/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="17" data-categories="cHl0aG9uJTJDcGh5c2ljcyUyQ2NoZW1pc3RyeQ==" data-listing-date-sort="1662789600000" data-listing-file-modified-sort="1795355318869" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="408">
+<div class="thumbnail"><a href="./posts/lennard-jones/index.html" class="no-external-icon">
 
-<p class="card-img-top"><img loading='lazy' src="posts/lennard-jones/index_files/figure-html/cell-3-output-1.png"  class="thumbnail-image card-img"/></p>
+<p class="card-img-top"><img loading='lazy' src="posts\lennard-jones\index_files\figure-html\cell-3-output-1.png"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/lennard-jones/index.html" class="no-external">Python: Lennard-Jones Potential</a>
+<a href="./posts/lennard-jones/index.html" class="no-external-icon">Python: Lennard-Jones Potential</a>
 </h3>
 <div class="listing-categories">
 
@@ -771,12 +825,14 @@ Alicia M. F. Key, PhD
 <div class="listing-category" onclick="window.quartoListingCategory('Y2hlbWlzdHJ5'); return false;">chemistry</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/lennard-jones/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/lennard-jones/index.html" class="no-external-icon">
 <span class="math display">\[ V(r) = 4 \epsilon \biggl[ \biggl (\frac{\sigma}{r}\biggr)^{12} -  \biggl (\frac{\sigma}{r}\biggr)^6 \biggr] \]</span>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/lennard-jones/index.html" class="no-external">
+<a href="./posts/lennard-jones/index.html" class="no-external-icon">
 <div class="listing-date">
 Sep 10, 2022
 </div>
@@ -786,15 +842,15 @@ Alicia M. F. Key, PhD
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="17" data-categories="cHl0aG9uJTJDcGh5c2ljcyUyQ2NoZW1pc3RyeQ==" data-listing-date-sort="1626415200000" data-listing-file-modified-sort="1794232450678" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="21" data-listing-word-count-sort="4182">
-<div class="thumbnail"><a href="./posts/hydrogen-atom/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="18" data-categories="cHl0aG9uJTJDcGh5c2ljcyUyQ2NoZW1pc3RyeQ==" data-listing-date-sort="1626415200000" data-listing-file-modified-sort="1795355318869" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="21" data-listing-word-count-sort="4182">
+<div class="thumbnail"><a href="./posts/hydrogen-atom/index.html" class="no-external-icon">
 
-<p class="card-img-top"><img loading='lazy' src="posts/hydrogen-atom/index_files/figure-html/cell-4-output-1.png"  class="thumbnail-image card-img"/></p>
+<p class="card-img-top"><img loading='lazy' src="posts\hydrogen-atom\index_files\figure-html\cell-4-output-1.png"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/hydrogen-atom/index.html" class="no-external">Python: Hydrogen Atom</a>
+<a href="./posts/hydrogen-atom/index.html" class="no-external-icon">Python: Hydrogen Atom</a>
 </h3>
 <div class="listing-categories">
 
@@ -805,12 +861,14 @@ Alicia M. F. Key, PhD
 <div class="listing-category" onclick="window.quartoListingCategory('Y2hlbWlzdHJ5'); return false;">chemistry</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/hydrogen-atom/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/hydrogen-atom/index.html" class="no-external-icon">
 In this post, I define a class to model the behavior of a hydrogen atom. In the process, I get to solve integrals like the following numerically to test my code:
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/hydrogen-atom/index.html" class="no-external">
+<a href="./posts/hydrogen-atom/index.html" class="no-external-icon">
 <div class="listing-date">
 Jul 16, 2021
 </div>
@@ -820,15 +878,15 @@ Alicia M. F. Key, PhD
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="18" data-categories="cHl0aG9uJTJDcGh5c2ljcyUyQ2NoZW1pc3RyeQ==" data-listing-date-sort="1626328800000" data-listing-file-modified-sort="1794232450681" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="638">
-<div class="thumbnail"><a href="./posts/rydberg-equation-and-hydrogen-spectra/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="19" data-categories="cHl0aG9uJTJDcGh5c2ljcyUyQ2NoZW1pc3RyeQ==" data-listing-date-sort="1626328800000" data-listing-file-modified-sort="1795355318916" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="638">
+<div class="thumbnail"><a href="./posts/rydberg-equation-and-hydrogen-spectra/index.html" class="no-external-icon">
 
-<p class="card-img-top"><img loading='lazy' src="posts/rydberg-equation-and-hydrogen-spectra/index_files/figure-html/cell-3-output-2.png"  class="thumbnail-image card-img"/></p>
+<p class="card-img-top"><img loading='lazy' src="posts\rydberg-equation-and-hydrogen-spectra\index_files\figure-html\cell-3-output-2.png"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/rydberg-equation-and-hydrogen-spectra/index.html" class="no-external">Python: Rydberg Equation and Hydrogen Spectra</a>
+<a href="./posts/rydberg-equation-and-hydrogen-spectra/index.html" class="no-external-icon">Python: Rydberg Equation and Hydrogen Spectra</a>
 </h3>
 <div class="listing-categories">
 
@@ -839,12 +897,14 @@ Alicia M. F. Key, PhD
 <div class="listing-category" onclick="window.quartoListingCategory('Y2hlbWlzdHJ5'); return false;">chemistry</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/rydberg-equation-and-hydrogen-spectra/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/rydberg-equation-and-hydrogen-spectra/index.html" class="no-external-icon">
 The Rydberg formula is used to predict emission spectrum lines from hydrogen. The significance of the Rydberg formula is that it was one of the first studies of quantum…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/rydberg-equation-and-hydrogen-spectra/index.html" class="no-external">
+<a href="./posts/rydberg-equation-and-hydrogen-spectra/index.html" class="no-external-icon">
 <div class="listing-date">
 Jul 15, 2021
 </div>
@@ -854,15 +914,15 @@ Alicia M. F. Key, PhD
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="19" data-categories="cHl0aG9uJTJDcGh5c2ljcyUyQ2NoZW1pc3RyeQ==" data-listing-date-sort="1626156000000" data-listing-file-modified-sort="1794232450681" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="15" data-listing-word-count-sort="2806">
-<div class="thumbnail"><a href="./posts/quantum-harmonic-oscillator/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="20" data-categories="cHl0aG9uJTJDcGh5c2ljcyUyQ2NoZW1pc3RyeQ==" data-listing-date-sort="1626156000000" data-listing-file-modified-sort="1795355318916" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="15" data-listing-word-count-sort="2806">
+<div class="thumbnail"><a href="./posts/quantum-harmonic-oscillator/index.html" class="no-external-icon">
 
-<p class="card-img-top"><img loading='lazy' src="posts/quantum-harmonic-oscillator/index_files/figure-html/cell-3-output-1.png"  class="thumbnail-image card-img"/></p>
+<p class="card-img-top"><img loading='lazy' src="posts\quantum-harmonic-oscillator\index_files\figure-html\cell-3-output-1.png"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/quantum-harmonic-oscillator/index.html" class="no-external">Python: Quantum harmonic oscillator</a>
+<a href="./posts/quantum-harmonic-oscillator/index.html" class="no-external-icon">Python: Quantum harmonic oscillator</a>
 </h3>
 <div class="listing-categories">
 
@@ -873,12 +933,14 @@ Alicia M. F. Key, PhD
 <div class="listing-category" onclick="window.quartoListingCategory('Y2hlbWlzdHJ5'); return false;">chemistry</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/quantum-harmonic-oscillator/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/quantum-harmonic-oscillator/index.html" class="no-external-icon">
 In this post, I will define Python code that models the quantum harmonic oscillator. This page follows page 290 to 297 in <em>Physical Chemistry, 8th Ed.</em> by Peter Atkins and…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/quantum-harmonic-oscillator/index.html" class="no-external">
+<a href="./posts/quantum-harmonic-oscillator/index.html" class="no-external-icon">
 <div class="listing-date">
 Jul 13, 2021
 </div>
@@ -888,15 +950,15 @@ Alicia M. F. Key, PhD
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="20" data-categories="cHl0aG9uJTJDcGh5c2ljcyUyQ2NoZW1pc3RyeQ==" data-listing-date-sort="1625983200000" data-listing-file-modified-sort="1794232450684" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="13" data-listing-word-count-sort="2553">
-<div class="thumbnail"><a href="./posts/two-non-interacting-particles/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="21" data-categories="cHl0aG9uJTJDcGh5c2ljcyUyQ2NoZW1pc3RyeQ==" data-listing-date-sort="1625983200000" data-listing-file-modified-sort="1795355318926" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="13" data-listing-word-count-sort="2553">
+<div class="thumbnail"><a href="./posts/two-non-interacting-particles/index.html" class="no-external-icon">
 
-<p class="card-img-top"><img loading='lazy' src="posts/two-non-interacting-particles/index_files/figure-html/cell-3-output-1.png"  class="thumbnail-image card-img"/></p>
+<p class="card-img-top"><img loading='lazy' src="posts\two-non-interacting-particles\index_files\figure-html\cell-3-output-1.png"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/two-non-interacting-particles/index.html" class="no-external">Python: Quantum mechanics: two non-interacting particles</a>
+<a href="./posts/two-non-interacting-particles/index.html" class="no-external-icon">Python: Quantum mechanics: two non-interacting particles</a>
 </h3>
 <div class="listing-categories">
 
@@ -907,12 +969,14 @@ Alicia M. F. Key, PhD
 <div class="listing-category" onclick="window.quartoListingCategory('Y2hlbWlzdHJ5'); return false;">chemistry</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/two-non-interacting-particles/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/two-non-interacting-particles/index.html" class="no-external-icon">
 This code and these plots explore <em>Molecular Modelling for Beginners, 2nd Ed.</em> by Alan Hinchliffe Section 12.6, pages 181 to 184. In this Section, the author explores the…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/two-non-interacting-particles/index.html" class="no-external">
+<a href="./posts/two-non-interacting-particles/index.html" class="no-external-icon">
 <div class="listing-date">
 Jul 11, 2021
 </div>
@@ -922,15 +986,15 @@ Alicia M. F. Key, PhD
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="21" data-categories="cHl0aG9uJTJDcGh5c2ljcyUyQ2NoZW1pc3RyeQ==" data-listing-date-sort="1625464800000" data-listing-file-modified-sort="1794232450680" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2191">
-<div class="thumbnail"><a href="./posts/particle-in-box/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="22" data-categories="cHl0aG9uJTJDcGh5c2ljcyUyQ2NoZW1pc3RyeQ==" data-listing-date-sort="1625464800000" data-listing-file-modified-sort="1795355318912" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2191">
+<div class="thumbnail"><a href="./posts/particle-in-box/index.html" class="no-external-icon">
 
-<p class="card-img-top"><img loading='lazy' src="posts/particle-in-box/index_files/figure-html/cell-3-output-1.png"  class="thumbnail-image card-img"/></p>
+<p class="card-img-top"><img loading='lazy' src="posts\particle-in-box\index_files\figure-html\cell-3-output-1.png"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/particle-in-box/index.html" class="no-external">Python: Quantum mechanics: particle in a box</a>
+<a href="./posts/particle-in-box/index.html" class="no-external-icon">Python: Quantum mechanics: particle in a box</a>
 </h3>
 <div class="listing-categories">
 
@@ -941,12 +1005,14 @@ Alicia M. F. Key, PhD
 <div class="listing-category" onclick="window.quartoListingCategory('Y2hlbWlzdHJ5'); return false;">chemistry</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/particle-in-box/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/particle-in-box/index.html" class="no-external-icon">
 This post explores the simplest quatnum mechanical system: the particle in a one-dimensioanl infinite potential well, also known as the one-dimensional particle in a box.
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/particle-in-box/index.html" class="no-external">
+<a href="./posts/particle-in-box/index.html" class="no-external-icon">
 <div class="listing-date">
 Jul 5, 2021
 </div>
@@ -956,15 +1022,15 @@ Alicia M. F. Key, PhD
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="22" data-categories="Y2hlbWlzdHJ5JTJDciUyQ3NvbHViaWxpdHk=" data-listing-date-sort="1619330400000" data-listing-file-modified-sort="1794232450681" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1624">
-<div class="thumbnail"><a href="./posts/solubility-clustering/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="23" data-categories="Y2hlbWlzdHJ5JTJDciUyQ3NvbHViaWxpdHk=" data-listing-date-sort="1619330400000" data-listing-file-modified-sort="1795355318919" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1624">
+<div class="thumbnail"><a href="./posts/solubility-clustering/index.html" class="no-external-icon">
 
-<p class="card-img-top"><img loading='lazy' src="posts/solubility-clustering/index_files/figure-html/unnamed-chunk-2-1.png"  class="thumbnail-image card-img"/></p>
+<p class="card-img-top"><img loading='lazy' src="posts\solubility-clustering\index_files\figure-html\unnamed-chunk-2-1.png"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/solubility-clustering/index.html" class="no-external">R: Solubility Clustering</a>
+<a href="./posts/solubility-clustering/index.html" class="no-external-icon">R: Solubility Clustering</a>
 </h3>
 <div class="listing-categories">
 
@@ -975,12 +1041,14 @@ Alicia M. F. Key, PhD
 <div class="listing-category" onclick="window.quartoListingCategory('c29sdWJpbGl0eQ=='); return false;">solubility</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/solubility-clustering/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/solubility-clustering/index.html" class="no-external-icon">
 In my prior aqueous solubility regression study, I did an exploratory data visualization and found intriguing plots of solubility versus other variables in the study. I…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/solubility-clustering/index.html" class="no-external">
+<a href="./posts/solubility-clustering/index.html" class="no-external-icon">
 <div class="listing-date">
 Apr 25, 2021
 </div>
@@ -990,15 +1058,15 @@ Alicia M. F. Key, PhD
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="23" data-categories="Y2hlbWlzdHJ5JTJDciUyQ3NvbHViaWxpdHk=" data-listing-date-sort="1610953200000" data-listing-file-modified-sort="1794232450682" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="10" data-listing-word-count-sort="1927">
-<div class="thumbnail"><a href="./posts/solubility-regression/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="24" data-categories="Y2hlbWlzdHJ5JTJDciUyQ3NvbHViaWxpdHk=" data-listing-date-sort="1610953200000" data-listing-file-modified-sort="1795355318920" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="10" data-listing-word-count-sort="1927">
+<div class="thumbnail"><a href="./posts/solubility-regression/index.html" class="no-external-icon">
 
-<p class="card-img-top"><img loading='lazy' src="posts/solubility-regression/index_files/figure-html/unnamed-chunk-2-1.png"  class="thumbnail-image card-img"/></p>
+<p class="card-img-top"><img loading='lazy' src="posts\solubility-regression\index_files\figure-html\unnamed-chunk-2-1.png"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/solubility-regression/index.html" class="no-external">R: Solubility Regression with Linear and Random Forest Models</a>
+<a href="./posts/solubility-regression/index.html" class="no-external-icon">R: Solubility Regression with Linear and Random Forest Models</a>
 </h3>
 <div class="listing-categories">
 
@@ -1009,12 +1077,14 @@ Alicia M. F. Key, PhD
 <div class="listing-category" onclick="window.quartoListingCategory('c29sdWJpbGl0eQ=='); return false;">solubility</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/solubility-regression/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/solubility-regression/index.html" class="no-external-icon">
 Aqueous solubility (ability to dissolve in water) is an essential property of a chemical compound important in the laboratory. Can the solubility of a compound be predicted…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/solubility-regression/index.html" class="no-external">
+<a href="./posts/solubility-regression/index.html" class="no-external-icon">
 <div class="listing-date">
 Jan 18, 2021
 </div>
@@ -1105,7 +1175,8 @@ Alicia M. F. Key, PhD
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -1114,8 +1185,69 @@ Alicia M. F. Key, PhD
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -1129,6 +1261,7 @@ Alicia M. F. Key, PhD
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -1291,44 +1424,54 @@ Alicia M. F. Key, PhD
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1426,6 +1569,9 @@ Alicia M. F. Key, PhD
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 

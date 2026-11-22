@@ -2,14 +2,14 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.19">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Alicia M. F. Key, PhD">
-<meta name="dcterms.date" content="2026-11-09">
+<meta name="dcterms.date" content="2026-11-22">
 
-<title>AliciaData Finance – Alicia M. F. Key, PhD - Quantitative Notes</title>
+<title>AliciaData Finance Methods and Results v2.7.x – Alicia M. F. Key, PhD - Quantitative Notes</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -40,14 +40,15 @@ ul.task-list li input[type="checkbox"] {
 <meta name="quarto:offset" content="../../">
 <script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../../site_libs/quarto-html/popper.min.js"></script>
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-445b8638c3d06994fee0907d791121c4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-48eea8e06ff06eb442a2daacfce5ac08.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -109,19 +110,18 @@ window.Quarto = {
 <link rel="stylesheet" href="../../styles.css">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top quarto-banner">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../../index.html">
     <span class="navbar-title">Alicia M. F. Key, PhD - Quantitative Notes</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -159,6 +159,7 @@ window.Quarto = {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -166,7 +167,7 @@ window.Quarto = {
 <header id="title-block-header" class="quarto-title-block default page-columns page-full">
   <div class="quarto-title-banner page-columns page-full">
     <div class="quarto-title column-body">
-      <h1 class="title">AliciaData Finance</h1>
+      <h1 class="title">AliciaData Finance Methods and Results v2.7.x</h1>
                       </div>
   </div>
     
@@ -183,7 +184,7 @@ window.Quarto = {
       <div>
       <div class="quarto-title-meta-heading">Published</div>
       <div class="quarto-title-meta-contents">
-        <p class="date">November 9, 2026</p>
+        <p class="date">November 22, 2026</p>
       </div>
     </div>
     
@@ -195,7 +196,7 @@ window.Quarto = {
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active" data-toc-expanded="3">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active" data-toc-expanded="3">
     <h2 id="toc-title">On this page</h2>
    
   <ul>
@@ -222,7 +223,6 @@ window.Quarto = {
   <li><a href="#backtest-methodology" id="toc-backtest-methodology" class="nav-link" data-scroll-target="#backtest-methodology">2.2.8 Backtest Methodology</a></li>
   </ul></li>
   <li><a href="#results" id="toc-results" class="nav-link" data-scroll-target="#results">2.3 Results</a></li>
-  <li><a href="#discussion" id="toc-discussion" class="nav-link" data-scroll-target="#discussion">2.4 Discussion</a></li>
   </ul></li>
   <li><a href="#time-series-forecasting" id="toc-time-series-forecasting" class="nav-link" data-scroll-target="#time-series-forecasting">3. Time-Series Forecasting</a>
   <ul class="collapse">
@@ -240,7 +240,7 @@ window.Quarto = {
 </nav>
     </div>
 <!-- main -->
-<main class="content quarto-banner-title-block" id="quarto-document-content">
+<main class="content quarto-banner-title-block" id="quarto-document-content" tabindex="-1">
 
 
 
@@ -267,7 +267,7 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="related-urls">1.2 Related URLs</h2>
 <ul>
 <li><a href="https://aliciadata.com">Live AliciaData Finance dashboard</a>: Dashboard with daily data and performance updates</li>
-<li><a href="https://github.com/akey7/aliciadata-finance-backend"><code>aliciadata-finance-backend</code> repo</a>: Analytical backend code repo that contains the analytical code described in the methods:</li>
+<li><a href="https://github.com/akey7/aliciadata-finance-backend"><code>aliciadata-finance-backend</code> repo</a>: Analytical backend code repo that contains the analytical code described in the methods.</li>
 <li><a href="https://github.com/akey7/aliciadata-finance-frontend"><code>aliciadata-finance-frontend</code> repo</a>: Lightweight dashboard code that displays analytical results on a UI.</li>
 </ul>
 </section>
@@ -299,11 +299,11 @@ Figure&nbsp;1: Portfolio optimization backtest KPIs and growth chart as of Novem
 </figcaption>
 </figure>
 </div>
-<p>To provide and analysis of a consistent snapshot of the calculations and UI, the <strong>data is as of November 2, 2026</strong>, with the backtest evaluation window being approximately the adjusted closes of the 61 days trading days prior to each out-of-sample evaluation day, and the optimization window being the adjusted closed of the 253 trading days prior to each optimization.</p>
-<p>This project focuses on optimizing for maximum Sharpe ratio. This is compared to a naive baseline that allocates asset weights equally. The performance of each portoflio is evaluated with a 60-day out-of-sample backtest. In the backtest, each portfolio is rebalanced through optimization or equal weighting every 5 days, with the weights of each asset allowed to float between rebalancing. Note that the reblanacing does not account for taxes or other costs associated with rebalancing. At the end of the backtests, results are annualized and reported as KPIs. The backtest results are also used to plot the growth of $1 invested at the begining of the evaluation period. Results are seen in <a href="#fig-portfolio-kpis-and-growth" class="quarto-xref">Figure&nbsp;1</a>.</p>
+<p>To provide an analysis of a consistent snapshot of the calculations and UI, the <strong>data is as of November 2, 2026</strong>, with the backtest evaluation window being the 250 trading days from November 3, 2025 to November 2, 2026, and the optimization window being the adjusted closes of the 250 trading days prior to each optimization.</p>
+<p>This project focuses on optimizing for maximum Sharpe ratio. This is compared to a naive baseline that allocates asset weights equally. The performance of each portfolio is evaluated with a 250-day out-of-sample backtest. In the backtest, each portfolio is rebalanced through optimization or equal weighting every 5 days, with the weights of each asset allowed to float between rebalancing. Note that the rebalancing does not account for taxes or other costs associated with rebalancing. At the end of the backtests, results are annualized and reported as KPIs. The backtest results are also used to plot the growth of $1 invested at the beginning of the evaluation period. Results are seen in <a href="#fig-portfolio-kpis-and-growth" class="quarto-xref">Figure&nbsp;1</a>.</p>
 <p>The maximum Sharpe ratio portfolio is long-only (no short positions), fully invested (weights sum to 100%), and at most 40.0% in any one ticker. The equal-weight portfolio is long-only (no short positions), fully invested (weights sum to 100%), and equal weights for each ticker.</p>
-<p>The KPIs are extrapolated from the 60-day backtest. CAGR (higher is better), cumulative return (higher is better), maximum drawdown (closer to 0% is better), and annualized volatility (realized) (lower is better.) For the data and backtest as of November 2, 2026, all of these metrics are better for the maximum Sharpe ratio portfolio, though these values can change daily, so if you look on the dashboard at live data, you may seen something different.</p>
-<p>This project also computes portfolio allocations using optimization objectives of maximum return. See more details about these optimization below.</p>
+<p>The KPIs are calculated from the 250-day backtest: CAGR (higher is better), cumulative return (higher is better), maximum drawdown (closer to 0% is better), and annualized volatility (realized) (lower is better). For the data and backtest as of November 2, 2026, all of these metrics are better for the maximum Sharpe ratio portfolio, though these values can change daily, so if you look on the dashboard at live data, you may see something different.</p>
+<p>This project also computes portfolio allocations using optimization objectives of maximum return. See more details about these optimizations below.</p>
 </section>
 <section id="methods" class="level2">
 <h2 class="anchored" data-anchor-id="methods">2.2 Methods</h2>
@@ -325,8 +325,8 @@ Figure&nbsp;1: Portfolio optimization backtest KPIs and growth chart as of Novem
 <li><span class="math inline">\(\mathbf{w}\)</span> is the vector of asset weights</li>
 <li><span class="math inline">\(\Sigma\)</span> is the covariance matrix of the assets</li>
 </ul>
-<p>Once the variance is calculated, finding the volatility of the returns is easy: Take square root of the variance (the standard deviation) and multipley the standard deviation by 100 to obtain a percentage.</p>
-<p>In addition to mean returns and return variance, another important concept is Sharpe ratio. The intuition is that the Sharpe ratio measures a portfolio’s risk-adjusted return by comparing its expected return above a risk-free benchmark to the volatility of its returns, with higher values indicating more excess return per unit of risk. In this case, the risk free return is that of the 3 month U.S. treasury bill on the date of interest. Higher Sharpe ratios are “better”. See <a href="#eq-sharpe-ratio" class="quarto-xref">Equation&nbsp;3</a> for the calculation.</p>
+<p>Once the variance is calculated, finding the volatility of the returns is easy: Take the square root of the variance (the standard deviation) and multiply the standard deviation by 100 to obtain a percentage.</p>
+<p>In addition to mean returns and return variance, another important concept is Sharpe ratio. The intuition is that the Sharpe ratio measures a portfolio’s risk-adjusted return by comparing its expected return above a risk-free benchmark to the volatility of its returns, with higher values indicating more excess return per unit of risk. In this case, the risk-free return is that of the 3-month U.S. treasury bill on the date of interest. Higher Sharpe ratios are “better”. See <a href="#eq-sharpe-ratio" class="quarto-xref">Equation&nbsp;3</a> for the calculation.</p>
 <p><span id="eq-sharpe-ratio"><span class="math display">\[
 S_p = \frac{E[R_p] - R_f}{\sigma_p}
 \tag{3}\]</span></span></p>
@@ -498,35 +498,39 @@ p(\tilde{\mathbf{w}}) = (n-1)! \quad \text{for } \tilde{\mathbf{w}} \in \Delta_n
 \operatorname{SD}\big( R^{(m)} \big) = \sqrt{ \frac{ \sum_{i=1}^{n} \left( R_i - \bar{R} \right)^2 }{ n\,(n+1) } }.
 \tag{27}\]</span></span></p>
 <p>This is roughly the assets’ own cross-sectional spread divided by <span class="math inline">\(\sqrt{n+1}\)</span>, and a binding cap narrows it further. The efficient frontier’s high-return end, by contrast, consists of concentrated portfolios near the corners of <span class="math inline">\(\mathcal{C}\)</span> (<a href="#eq-maxret-cases" class="quarto-xref">Equation&nbsp;13</a>), which have little volume under a uniform distribution when <span class="math inline">\(n\)</span> is large. So the cloud illustrates the feasible region but does not fill it, and few draws come near the frontier.</p>
-<p><strong>Share near the frontier.</strong> Let <span class="math inline">\(\hat{f}(\sigma)\)</span> be the efficient frontier’s return at volatility <span class="math inline">\(\sigma\)</span>, interpolated linearly between the reached points of <a href="#eq-frontier-annualized" class="quarto-xref">Equation&nbsp;18</a>. Below the least volatile point it equals <span class="math inline">\(R_{\text{ann},1}\)</span>, and above the most volatile point it equals the highest frontier return. For a tolerance <span class="math inline">\(\tau\)</span> in percentage points, the reported share is</p>
+<p><strong>Share near the frontier.</strong> Let <span class="math inline">\(\hat{f}(\sigma)\)</span> be the efficient frontier’s return at volatility <span class="math inline">\(\sigma\)</span>, interpolated linearly between the reached points of <a href="#eq-frontier-annualized" class="quarto-xref">Equation&nbsp;18</a>. Below the least volatile point it equals <span class="math inline">\(R_{\text{ann},1}\)</span>, and above the most volatile point it equals the highest frontier return. For a tolerance <span class="math inline">\(\eta\)</span> in percentage points, the reported share is</p>
+<p><span id="eq-near-frontier"><span class="math display">\[
+\text{share}_\eta = \frac{1}{M} \sum_{m=1}^{M} \mathbb{1}\!\left[ \hat{f}\big(\sigma^{(m)}\big) - R^{(m)} \le \eta \right].
+\tag{28}\]</span></span></p>
+<p>The true frontier is concave in <span class="math inline">\((\sigma, R)\)</span>, so the chords of <span class="math inline">\(\hat{f}\)</span> lie on or below it, and <a href="#eq-near-frontier" class="quarto-xref">Equation&nbsp;28</a> can only overstate the share.</p>
 </section>
 <section id="backtest-methodology" class="level3">
 <h3 class="anchored" data-anchor-id="backtest-methodology">2.2.8 Backtest Methodology</h3>
 <p>Index NYSE trading sessions by <span class="math inline">\(s\)</span>, and let <span class="math inline">\(t\)</span> be the last session (the as-of date). The backtest has three settings: <span class="math inline">\(E\)</span> scored sessions, <span class="math inline">\(T\)</span> daily returns per training window, and a rebalance every <span class="math inline">\(H\)</span> sessions, where <span class="math inline">\(H\)</span> divides <span class="math inline">\(E\)</span>. In this section, daily simple returns are fractions, <span class="math inline">\(r_{s,i} = P_{s,i} / P_{s-1,i} - 1\)</span>; reported values are converted to percent.</p>
 <p><strong>Schedule.</strong> There are <span class="math inline">\(K = E / H\)</span> rebalances, at the closes of</p>
 <p><span id="eq-bt-schedule"><span class="math display">\[
-\tau_k = t - E + (k - 1)\, H, \qquad k = 1, \dots, K,
-\tag{28}\]</span></span></p>
-<p>so the first is at <span class="math inline">\(t - E\)</span> and the last at <span class="math inline">\(t - H\)</span>. There is no rebalance at <span class="math inline">\(t\)</span>. Holding period <span class="math inline">\(k\)</span> is the <span class="math inline">\(H\)</span> sessions <span class="math inline">\(\tau_k + 1, \dots, \tau_k + H\)</span>. The holding periods are consecutive, do not overlap, and together cover the scored sessions <span class="math inline">\(t - E + 1, \dots, t\)</span>.</p>
-<p><strong>Max Sharpe ratio portfolio.</strong> At each rebalance, <span class="math inline">\(\boldsymbol{\mu}^{(k)}\)</span> and <span class="math inline">\(\boldsymbol{\Sigma}^{(k)}\)</span> are estimated as in <a href="#eq-estimates" class="quarto-xref">Equation&nbsp;5</a> from the <span class="math inline">\(T\)</span> returns ending at the close of <span class="math inline">\(\tau_k\)</span>, that is, from the <span class="math inline">\(T + 1\)</span> closes <span class="math inline">\(P_{\tau_k - T}, \dots, P_{\tau_k}\)</span>. The risk-free rate <span class="math inline">\(r_f^{(k)}\)</span> is the last DTB3 observation dated strictly before <span class="math inline">\(\tau_k\)</span>, divided by 252. The target weights solve</p>
+b_k = t - E + (k - 1)\, H, \qquad k = 1, \dots, K,
+\tag{29}\]</span></span></p>
+<p>so the first is at <span class="math inline">\(t - E\)</span> and the last at <span class="math inline">\(t - H\)</span>. There is no rebalance at <span class="math inline">\(t\)</span>. Holding period <span class="math inline">\(k\)</span> is the <span class="math inline">\(H\)</span> sessions <span class="math inline">\(b_k + 1, \dots, b_k + H\)</span>. The holding periods are consecutive, do not overlap, and together cover the scored sessions <span class="math inline">\(t - E + 1, \dots, t\)</span>.</p>
+<p><strong>Max Sharpe ratio portfolio.</strong> At each rebalance, <span class="math inline">\(\boldsymbol{\mu}^{(k)}\)</span> and <span class="math inline">\(\boldsymbol{\Sigma}^{(k)}\)</span> are estimated as in <a href="#eq-estimates" class="quarto-xref">Equation&nbsp;5</a> from the <span class="math inline">\(T\)</span> returns ending at the close of <span class="math inline">\(b_k\)</span>, that is, from the <span class="math inline">\(T + 1\)</span> closes <span class="math inline">\(P_{b_k - T}, \dots, P_{b_k}\)</span>. The risk-free rate <span class="math inline">\(r_f^{(k)}\)</span> is the last DTB3 observation dated strictly before <span class="math inline">\(b_k\)</span>, divided by 252. The target weights solve</p>
 <p><span id="eq-bt-maxsharpe"><span class="math display">\[
 \mathbf{w}^{S}_{k} = \arg\max_{\mathbf{w} \in \mathcal{C}} \;
 \frac{\mathbf{w}^\top \boldsymbol{\mu}^{(k)} - r_f^{(k)}}{\sqrt{\mathbf{w}^\top \boldsymbol{\Sigma}^{(k)}\, \mathbf{w}}},
-\tag{29}\]</span></span></p>
-<p>which is <a href="#eq-maxsharpe-problem" class="quarto-xref">Equation&nbsp;6</a> on the feasible set <a href="#eq-feasible-set" class="quarto-xref">Equation&nbsp;23</a>, solved with SLSQP. Every input ends at <span class="math inline">\(\tau_k\)</span>, before the first return of holding period <span class="math inline">\(k\)</span>, so there is no look-ahead. If the solver does not converge, or its weights violate the constraints, the fallback applies: <span class="math inline">\(\mathbf{w}^{S}_{k} = \mathbf{w}^{S}_{k-1}\)</span>, or <span class="math inline">\(\tfrac{1}{n}\mathbf{1}_n\)</span> when <span class="math inline">\(k = 1\)</span>.</p>
+\tag{30}\]</span></span></p>
+<p>which is <a href="#eq-maxsharpe-problem" class="quarto-xref">Equation&nbsp;6</a> on the feasible set <a href="#eq-feasible-set" class="quarto-xref">Equation&nbsp;23</a>, solved with SLSQP. Every input ends at <span class="math inline">\(b_k\)</span>, before the first return of holding period <span class="math inline">\(k\)</span>, so there is no look-ahead. If the solver does not converge, or its weights violate the constraints, the fallback applies: <span class="math inline">\(\mathbf{w}^{S}_{k} = \mathbf{w}^{S}_{k-1}\)</span>, or <span class="math inline">\(\tfrac{1}{n}\mathbf{1}_n\)</span> when <span class="math inline">\(k = 1\)</span>.</p>
 <p><strong>Equal-weight baseline.</strong> On the same dates, <span class="math inline">\(\mathbf{w}^{\text{EW}}_{k} = \tfrac{1}{n}\mathbf{1}_n\)</span>.</p>
 <p><strong>Holding and drift.</strong> Between rebalances, nothing is traded. For a portfolio with target weights <span class="math inline">\(\mathbf{w}_k\)</span>, the value of position <span class="math inline">\(i\)</span> at the close of session <span class="math inline">\(s\)</span> in holding period <span class="math inline">\(k\)</span> is</p>
 <p><span id="eq-bt-positions"><span class="math display">\[
-v_{s,i} = w_{k,i} \prod_{u = \tau_k + 1}^{s} \left( 1 + r_{u,i} \right),
-\qquad s = \tau_k + 1, \dots, \tau_k + H,
-\tag{30}\]</span></span></p>
-<p>with <span class="math inline">\(v_{\tau_k, i} = w_{k,i}\)</span>. The portfolio’s daily return is</p>
+v_{s,i} = w_{k,i} \prod_{u = b_k + 1}^{s} \left( 1 + r_{u,i} \right),
+\qquad s = b_k + 1, \dots, b_k + H,
+\tag{31}\]</span></span></p>
+<p>with <span class="math inline">\(v_{b_k, i} = w_{k,i}\)</span>. The portfolio’s daily return is</p>
 <p><span id="eq-bt-return"><span class="math display">\[
 r^{p}_{s} = \frac{\sum_i v_{s,i}}{\sum_i v_{s-1,i}} - 1
 = \sum_{i=1}^{n} \tilde{w}_{s-1,i}\, r_{s,i},
 \qquad
 \tilde{w}_{s-1,i} = \frac{v_{s-1,i}}{\sum_j v_{s-1,j}},
-\tag{31}\]</span></span></p>
+\tag{32}\]</span></span></p>
 <p>where <span class="math inline">\(\tilde{\mathbf{w}}_{s-1}\)</span> are the drifted weights. These satisfy the budget and long-only constraints, but can exceed the cap <span class="math inline">\(c\)</span> between rebalances.</p>
 <p><strong>Wealth.</strong> Both portfolios start with $1 at the close of <span class="math inline">\(t - E\)</span> and compound their <span class="math inline">\(E\)</span> daily returns:</p>
 <p><span id="eq-bt-wealth"><span class="math display">\[
@@ -534,7 +538,7 @@ W_{t-E} = 1,
 \qquad
 W_s = W_{s-1} \left( 1 + r^{p}_{s} \right),
 \qquad s = t - E + 1, \dots, t.
-\tag{32}\]</span></span></p>
+\tag{33}\]</span></span></p>
 <p><strong>Metrics.</strong> For each portfolio, in percent:</p>
 <p><span id="eq-bt-metrics"><span class="math display">\[
 \begin{aligned}
@@ -544,19 +548,15 @@ W_s = W_{s-1} \left( 1 + r^{p}_{s} \right),
 \text{Annualized volatility (realized)} &amp;= 100 \sqrt{252}\;
 \sqrt{ \frac{1}{E - 1} \sum_{s = t - E + 1}^{t} \left( r^{p}_{s} - \bar{r}^{p} \right)^2 },
 \end{aligned}
-\tag{33}\]</span></span></p>
-<p>where <span class="math inline">\(\bar{r}^{p}\)</span> is the mean of the <span class="math inline">\(E\)</span> daily returns. CAGR is compounded, unlike the arithmetic annualization of <a href="#eq-sharpe-annualized" class="quarto-xref">Equation&nbsp;7</a>. The initial $1 counts toward the running peak in the drawdown.</p>
-<p><strong>Live portfolio.</strong> One more optimization, <a href="#eq-bt-maxsharpe" class="quarto-xref">Equation&nbsp;29</a> at <span class="math inline">\(\tau = t\)</span> with the same <span class="math inline">\(T\)</span> and the same risk-free rule, gives the current maximum Sharpe ratio portfolio. It is the portfolio reported by the optimization, and it holds nothing in the backtest (see <a href="#fig-mean-variance" class="quarto-xref">Figure&nbsp;2</a>).</p>
-<p><span id="eq-near-frontier"><span class="math display">\[
-\text{share}_\tau = \frac{1}{M} \sum_{m=1}^{M} \mathbb{1}\!\left[ \hat{f}\big(\sigma^{(m)}\big) - R^{(m)} \le \tau \right].
 \tag{34}\]</span></span></p>
-<p>The true frontier is concave in <span class="math inline">\((\sigma, R)\)</span>, so the chords of <span class="math inline">\(\hat{f}\)</span> lie on or below it, and <a href="#eq-near-frontier" class="quarto-xref">Equation&nbsp;34</a> can only overstate the share.</p>
+<p>where <span class="math inline">\(\bar{r}^{p}\)</span> is the mean of the <span class="math inline">\(E\)</span> daily returns. CAGR is compounded, unlike the arithmetic annualization of <a href="#eq-sharpe-annualized" class="quarto-xref">Equation&nbsp;7</a>. The initial $1 counts toward the running peak in the drawdown.</p>
+<p><strong>Live portfolio.</strong> One more optimization, <a href="#eq-bt-maxsharpe" class="quarto-xref">Equation&nbsp;30</a> at <span class="math inline">\(b = t\)</span> with the same <span class="math inline">\(T\)</span> and the same risk-free rule, gives the current maximum Sharpe ratio portfolio. It is the portfolio reported by the optimization, and it holds nothing in the backtest (see <a href="#fig-mean-variance" class="quarto-xref">Figure&nbsp;2</a>).</p>
 </section>
 </section>
 <section id="results" class="level2">
 <h2 class="anchored" data-anchor-id="results">2.3 Results</h2>
-<p>Still using results as of <strong>November 2, 2026</strong>, let’s dive into the each portfolio optimization to see how they compare.</p>
-<p><a href="#tbl-individual-assets" class="quarto-xref">Table&nbsp;1</a> shows the performane of individual tickers annualized with the same method as other results in this study. No optimization allowed more than 40.0% in any one ticker, so a single ticker is not a feasible portfolio. This table shows which tickers pull the random portfolios and the frontier toward higher or lower return and volatility.</p>
+<p>Still using results as of <strong>November 2, 2026</strong>, let’s dive into each portfolio optimization to see how they compare.</p>
+<p><a href="#tbl-individual-assets" class="quarto-xref">Table&nbsp;1</a> shows the performance of individual tickers annualized with the same method as other results in this study. No optimization allowed more than 40.0% in any one ticker, so a single ticker is not a feasible portfolio. This table shows which tickers pull the random portfolios and the frontier toward higher or lower return and volatility.</p>
 <div id="tbl-individual-assets" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-individual-assets-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -630,11 +630,11 @@ Table&nbsp;1: Each ticker held on its own, estimated from the same daily data as
 <p>Optimizing each portfolio with different objective functions yields a different selection of assets with differing weights, as listed in <a href="#tbl-portfolio-weights" class="quarto-xref">Table&nbsp;2</a>. Each objective function selected 3 to 4 weights and distributed them differently. A few observations according to each objective function are listed below. While the objective functions differ, all optimizations obey the same constraints: long positions only, all weights sum to 100%, and no more than 40% in any single ticker.</p>
 <ol type="1">
 <li><p><strong>Max Sharpe ratio objective</strong> This objective function selected 3 assets: XLE, VOO, and XBI (ETFs representing the energy sector, S&amp;P 500, and biotech) with approximate weights of 40%, 38%, and 22% respectively. Of the three objectives, this portfolio has the most even distribution of weights among its selected assets.</p></li>
-<li><p><strong>Minimum variance objective</strong> This objective selected 4 assets XLE, VOO, XBI, and FXE (ETFs representing the energy sector, S&amp;P 500, biotech sector, EUR/USD exchange) with approximate weights of 19%, 40%, 1%, and 40%, respectively. Like the Max Sharpe objective, it drops assets that are wildly volatile or negative/weakly positive returns.</p></li>
+<li><p><strong>Minimum variance objective</strong> This objective selected 4 assets: XLE, VOO, XBI, and FXE (ETFs representing the energy sector, S&amp;P 500, biotech sector, EUR/USD exchange) with approximate weights of 19%, 40%, 1%, and 40%, respectively. Like the Max Sharpe objective, it drops assets that are wildly volatile or have negative/weakly positive returns.</p></li>
 <li><p><strong>Maximum return objective</strong> This optimization took the most risks by concentrating its allocations in XLE, XBI, and VXUS (ETFs for the energy and biotech sectors and stock markets outside the U.S.)</p></li>
 </ol>
-<p>All optimizations selected the energy sector, and 2 optimization selected the biotech sector (at least to a significant extent). All 3 objectives dropped assets that are wildly volatile or negative/weakly positive returns.</p>
-<p><a href="#tbl-portfolio-weights" class="quarto-xref">Table&nbsp;2</a> lists the weights of each asset in portfolios optimized according to the opjective function in the column name.</p>
+<p>All optimizations selected the energy sector, and 2 optimizations selected the biotech sector (at least to a significant extent). All 3 objectives dropped assets that are wildly volatile or have negative/weakly positive returns.</p>
+<p><a href="#tbl-portfolio-weights" class="quarto-xref">Table&nbsp;2</a> lists the weights of each asset in portfolios optimized according to the objective function in the column name.</p>
 <div id="tbl-portfolio-weights" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-portfolio-weights-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -722,15 +722,12 @@ Table&nbsp;2: Optimized portfolio asset weights by objective function
 <img src="fig02-mean-variance-portfolio-optimization.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-mean-variance-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;2: Figure 2. Mean-variance portfolio optimization plot as of November 2, 2026.
+Figure&nbsp;2: Mean-variance portfolio optimization plot as of November 2, 2026.
 </figcaption>
 </figure>
 </div>
 <p>In <a href="#fig-mean-variance" class="quarto-xref">Figure&nbsp;2</a> the random portfolios illustrate the feasible risk–return combinations generated by different portfolio weights. The efficient frontier traces the upper boundary of this feasible set, from the minimum-variance portfolio to the maximum-return portfolio, and represents portfolios that maximize expected return for a given level of volatility. Portfolios below and to the right of the frontier are mean–variance inefficient because another feasible portfolio offers higher expected return for the same risk, lower risk for the same expected return, or both.</p>
 <p>In <a href="#fig-mean-variance" class="quarto-xref">Figure&nbsp;2</a> the capital allocation line begins at the risk-free rate and is tangent to the efficient frontier at the maximum-Sharpe-ratio portfolio. Its slope is the Sharpe ratio, so the tangency portfolio provides the greatest expected excess return per unit of volatility among the risky portfolios considered. Investors able to combine the risk-free asset with the risky portfolio can therefore move along this line to select different overall risk levels while retaining the same optimal risky-asset portfolio.</p>
-</section>
-<section id="discussion" class="level2">
-<h2 class="anchored" data-anchor-id="discussion">2.4 Discussion</h2>
 </section>
 </section>
 <section id="time-series-forecasting" class="level1">
@@ -750,8 +747,8 @@ Figure&nbsp;3: ARIMA and naive models of FXE prices as of November 2, 2026.
 <p>As with the portfolio optimization, to provide an analysis of a consistent snapshot of the calculations and UI, the <strong>data is as of November 2, 2026</strong>. The goal of this part of the project is the following:</p>
 <ol type="1">
 <li><p>Walk-forward training of ARIMA models, based on 252 trading days of adjusted close data, and using these models to predict the out-of-sample adjusted close 1 day ahead of the training window.</p></li>
-<li><p>Compare these trained ARIMA models to a baseline/naive persistence forecast that assumes the next day’s adjusted close price is equal the current day.</p></li>
-<li><p>Calculate performance metrics for both ARIMA and naive model to determine if the ARIMA model beat the naive forecast.</p></li>
+<li><p>Compare these trained ARIMA models to a baseline/naive persistence forecast that assumes the next day’s adjusted close price is equal to the current day’s.</p></li>
+<li><p>Calculate performance metrics for both the ARIMA and naive models to determine if the ARIMA model beat the naive forecast.</p></li>
 </ol>
 </section>
 <section id="methods-1" class="level2">
@@ -765,7 +762,7 @@ Figure&nbsp;3: ARIMA and naive models of FXE prices as of November 2, 2026.
 \tag{35}\]</span></span></p>
 <p>Window <span class="math inline">\(j\)</span> holds the <span class="math inline">\(L + 1\)</span> closes <span class="math inline">\(P_{\tau_j - L}, \dots, P_{\tau_j}\)</span>, that is, the <span class="math inline">\(L\)</span> log returns <span class="math inline">\(y_{\tau_j - L + 1}, \dots, y_{\tau_j}\)</span> (<a href="#eq-arima-logret" class="quarto-xref">Equation&nbsp;37</a>), and produces a one-step-ahead forecast of the close on session <span class="math inline">\(\tau_j + 1\)</span>. Consecutive windows overlap in all but one observation: each slides forward by one session.</p>
 <ul>
-<li>For <span class="math inline">\(j = 0, \dots, E - 1\)</span>, the forecast session <span class="math inline">\(\tau_j + 1 \in \{ t - E + 1, \dots, t \}\)</span> has an actual close. These <span class="math inline">\(E\)</span> forecasts are the out-of-sample backtest scored in <a href="#eq-fc-scored" class="quarto-xref">Equation&nbsp;43</a>, over the same sessions as the portfolio backtest (<a href="#eq-bt-schedule" class="quarto-xref">Equation&nbsp;28</a>).</li>
+<li>For <span class="math inline">\(j = 0, \dots, E - 1\)</span>, the forecast session <span class="math inline">\(\tau_j + 1 \in \{ t - E + 1, \dots, t \}\)</span> has an actual close. These <span class="math inline">\(E\)</span> forecasts are the out-of-sample backtest scored in <a href="#eq-fc-scored" class="quarto-xref">Equation&nbsp;43</a>, over the same sessions as the portfolio backtest (<a href="#eq-bt-schedule" class="quarto-xref">Equation&nbsp;29</a>).</li>
 <li>For <span class="math inline">\(j = E\)</span>, the forecast session is <span class="math inline">\(t + 1\)</span>, the next trading day, whose close is not yet known. This is the live forecast, and it is never scored.</li>
 </ul>
 <p><strong>Procedure.</strong> For each ticker and each origin <span class="math inline">\(\tau_j\)</span>, independently:</p>
@@ -905,7 +902,7 @@ n_{\text{eff}} = \frac{n}{1 + 2 \sum_{k=1}^{n-1} \left( 1 - \frac{k}{n} \right) 
 </section>
 <section id="integration-and-future-work" class="level1">
 <h1>4. Integration and Future Work</h1>
-<p>The optimization and forecasting components are currently evaluated independently. Forecast estimates are not used as expected-return inputs to portfolio optimization because the forecasting analysis does not demonstrate sufficient out-of-sample improvement over a naive persistence benchmark. Integration therefore remains a potential extension rather than an assumption of the current system. However, prior to integrating time series forecasts with the portfolio optimization, I would explore more sophiticated time series models that incorporate seasonality and exogenous variables, such as SARIMAX.</p>
+<p>The optimization and forecasting components are currently evaluated independently. Forecast estimates are not used as expected-return inputs to portfolio optimization because the forecasting analysis does not demonstrate sufficient out-of-sample improvement over a naive persistence benchmark. Integration therefore remains a potential extension rather than an assumption of the current system. However, prior to integrating time series forecasts with the portfolio optimization, I would explore more sophisticated time series models that incorporate seasonality and exogenous variables, such as SARIMAX.</p>
 
 
 </section>
@@ -989,7 +986,8 @@ n_{\text{eff}} = \frac{n}{1 + 2 \sum_{k=1}^{n-1} \left( 1 - \frac{k}{n} \right) 
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -998,8 +996,69 @@ n_{\text{eff}} = \frac{n}{1 + 2 \sum_{k=1}^{n-1} \left( 1 - \frac{k}{n} \right) 
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -1013,6 +1072,7 @@ n_{\text{eff}} = \frac{n}{1 + 2 \sum_{k=1}^{n-1} \left( 1 - \frac{k}{n} \right) 
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -1175,44 +1235,54 @@ n_{\text{eff}} = \frac{n}{1 + 2 \sum_{k=1}^{n-1} \left( 1 - \frac{k}{n} \right) 
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1310,6 +1380,9 @@ n_{\text{eff}} = \frac{n}{1 + 2 \sum_{k=1}^{n-1} \left( 1 - \frac{k}{n} \right) 
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 

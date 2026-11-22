@@ -2,6 +2,7 @@
   {
     "listing": "/random-notes.html",
     "items": [
+      "/posts/aliciadata-finance-v-2-7/index.html",
       "/posts/strogatz-ex-7-3-2/index.html",
       "/posts/strogatz-fig-8-1-6/index.html",
       "/posts/strogatz-ex-7-1-2/index.html",
@@ -31,7 +32,7 @@
   {
     "listing": "/index.html",
     "items": [
-      "/posts/aliciadata-finance/index.html",
+      "/posts/aliciadata-finance-v-2-7/index.html",
       "/posts/blood-storage-in-silico/index.html",
       "/posts/organicdl/index.html"
     ]

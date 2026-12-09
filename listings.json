@@ -2,12 +2,12 @@
   {
     "listing": "/random-notes.html",
     "items": [
-      "/posts/aliciadata-finance-v-2-7/index.html",
       "/posts/strogatz-ex-7-3-2/index.html",
       "/posts/strogatz-fig-8-1-6/index.html",
       "/posts/strogatz-ex-7-1-2/index.html",
       "/posts/strogatz-ch-06/index.html",
       "/posts/strogatz-ch-05/index.html",
+      "/posts/organicdl/index.html",
       "/posts/multivariate_normal_distribution/index.html",
       "/posts/metropolis_basic/index.html",
       "/posts/mm_basic/index.html",
@@ -32,9 +32,9 @@
   {
     "listing": "/index.html",
     "items": [
+      "/posts/aliciadata-vision/index.html",
       "/posts/aliciadata-finance-v-2-7/index.html",
-      "/posts/blood-storage-in-silico/index.html",
-      "/posts/organicdl/index.html"
+      "/posts/blood-storage-in-silico/index.html"
     ]
   }
 ]

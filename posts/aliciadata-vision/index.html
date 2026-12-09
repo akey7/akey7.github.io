@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Alicia M. F. Key, PhD">
+<meta name="dcterms.date" content="2026-12-09">
+
+<title>AliciaData Vision – Alicia M. F. Key, PhD - Quantitative Notes</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-48eea8e06ff06eb442a2daacfce5ac08.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="../../styles.css">
+</head>
+
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top quarto-banner">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">Alicia M. F. Key, PhD - Quantitative Notes</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html"> 
+<span class="menu-text">Blog</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../random-notes.html"> 
+<span class="menu-text">Random Notes</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/akey7"> <i class="bi bi-github" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.youtube.com/@aliciascience"> <i class="bi bi-youtube" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/akey7/"> <i class="bi bi-linkedin" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<header id="title-block-header" class="quarto-title-block default page-columns page-full">
+  <div class="quarto-title-banner page-columns page-full">
+    <div class="quarto-title column-body">
+      <h1 class="title">AliciaData Vision</h1>
+            <p class="subtitle lead">Teaching a CNN to Spot Benzene Rings Using Only Synthetic Data</p>
+                      </div>
+  </div>
+    
+  
+  <div class="quarto-title-meta">
+
+      <div>
+      <div class="quarto-title-meta-heading">Author</div>
+      <div class="quarto-title-meta-contents">
+               <p>Alicia M. F. Key, PhD </p>
+            </div>
+    </div>
+      
+      <div>
+      <div class="quarto-title-meta-heading">Published</div>
+      <div class="quarto-title-meta-contents">
+        <p class="date">December 9, 2026</p>
+      </div>
+    </div>
+    
+      
+    </div>
+    
+  
+  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active" data-toc-expanded="99">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#introduction" id="toc-introduction" class="nav-link active" data-scroll-target="#introduction">Introduction</a></li>
+  <li><a href="#methods" id="toc-methods" class="nav-link" data-scroll-target="#methods">Methods</a></li>
+  <li><a href="#results" id="toc-results" class="nav-link" data-scroll-target="#results">Results</a></li>
+  <li><a href="#analysis" id="toc-analysis" class="nav-link" data-scroll-target="#analysis">Analysis</a></li>
+  <li><a href="#discussion" id="toc-discussion" class="nav-link" data-scroll-target="#discussion">Discussion</a></li>
+  <li><a href="#reproducability-and-source-code" id="toc-reproducability-and-source-code" class="nav-link" data-scroll-target="#reproducability-and-source-code">Reproducability and Source Code</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content quarto-banner-title-block" id="quarto-document-content" tabindex="-1">
+
+
+
+
+
+<section id="introduction" class="level2">
+<h2 class="anchored" data-anchor-id="introduction">Introduction</h2>
+<p>This is a toy problem: can a convolutional neural network (CNN) learn to tell whether a drawing of a molecule contains a benzene ring? By “benzene ring” I mean a six-membered aromatic ring made only of carbon atoms, with no nitrogen, oxygen, or other heteroatom in the ring. Chemists draw it in two ways: as a hexagon with alternating double bonds (the Kekulé structure), or as a hexagon with a circle inside (<a href="#fig-benzene-notation" class="quarto-xref">Figure&nbsp;1</a>).</p>
+<div id="fig-benzene-notation" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Benzene drawn in Kekulé and aromatic-circle notation">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-benzene-notation-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="fig00_benzene_notation.png" class="img-fluid figure-img" alt="Benzene drawn in Kekulé and aromatic-circle notation">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-benzene-notation-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: Benzene in the two notations used in this project, drawn by the same code that made the training images.
+</figcaption>
+</figure>
+</div>
+<p>My goal was to classify 396 photographs of molecular diagrams that I took of printed pages of an organic chemistry textbook (McMurry, <em>Organic Chemistry</em>, 6th edition, 2003) and its study guide and solutions manual. The models were trained only on larger, synthetic datasets: no model saw a photo during training or tuning. The synthetic data are exactly balanced between the two classes, and the photos nearly so (199 without a benzene ring, 197 with one). This is a follow-up to <a href="https://akey7.github.io/posts/organicdl/">a project I published in March 2025</a>. There, I trained a frozen, ImageNet-pretrained VGG16 with a small trained head on 300 photos and reached 76% accuracy on 110 held-out photos. This time I wanted to train on synthetic data and to run a much more careful set of experiments. The best approach got 89% of the 396 photos right (a majority vote of five models; a single model averaged 88% balanced accuracy). I generated the training images from molecules in <a href="https://www.ebi.ac.uk/chebi/">ChEBI</a> (Chemical Entities of Biological Interest), a free, curated database of small molecules, and drew them with the cheminformatics toolkit <a href="https://www.rdkit.org/">RDKit</a>. Every molecule was drawn twice, once in each notation, in a clean, publication-quality style. During training, I could also degrade those images on the fly to look like photos of printed pages, with a fresh random degradation each time an image was used. I compared three kinds of models on the photos: a classical, non-CNN baseline (gradient boosting on HOG edge features), a small CNN trained from scratch, and an ImageNet-pretrained ResNet-18 fine-tuned on clean or on degraded images. The ResNet-18 fine-tuned on degraded images came out on top.</p>
+</section>
+<section id="methods" class="level2">
+<h2 class="anchored" data-anchor-id="methods">Methods</h2>
+<p>My main score is balanced accuracy at a fixed 0.5 threshold: the average of the accuracy on each class, so a model that calls everything “benzene” scores 0.5. I also report ROC-AUC, which measures how well a model ranks photos regardless of the threshold, and I never tuned the threshold on the photos. I trained each network with five random seeds and report the mean, a five-model majority vote, and bootstrap 95% confidence intervals; I wrote down the main comparisons before running them. To see where the networks look, I used Grad-CAM and measured the share of its attention map inside the benzene ring, whose position is known exactly in the synthetic images. To measure robustness, I scored the networks on synthetic test images under 14 kinds of corruption (blur, noise, rotation, and so on) at increasing severity.</p>
+<p>Every experiment is defined by a YAML config that is validated when it loads, and each run saves its resolved config, seed, git commit, and software environment, so any result can be traced and rerun. The repository has a strict layout: input data, generated outputs, and code live in separate folders, and generated files are never edited by hand. A dated decision log serves as my lab notebook: every experiment, its results, and the decision it led to, including the ones that went wrong. The stack is PyTorch with CUDA on an Nvidia GPU, RDKit to draw the molecules, and Pillow for image handling, with dependencies managed by uv and tests run in continuous integration.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Dataset</td>
+<td><code>chebi_v2</code> (data version 2)</td>
+</tr>
+<tr class="even">
+<td>Molecules</td>
+<td>5,600 (2,800 per class)</td>
+</tr>
+<tr class="odd">
+<td>Split</td>
+<td>Bemis–Murcko scaffold split, single-ring scaffolds split per molecule; 70 / 15 / 15</td>
+</tr>
+<tr class="even">
+<td>Train / val / test molecules</td>
+<td>3,920 / 840 / 840, each split 50% positive</td>
+</tr>
+<tr class="odd">
+<td>Scaffold groups in more than one split</td>
+<td>0 (also 0 duplicate InChIKeys)</td>
+</tr>
+<tr class="even">
+<td>Renders per molecule</td>
+<td>2 (one Kekulé, one aromatic circle)</td>
+</tr>
+<tr class="odd">
+<td>Test images</td>
+<td>1,680</td>
+</tr>
+<tr class="even">
+<td>Photos</td>
+<td>396 (199 / 197); McMurry, <em>Organic Chemistry</em> 6th ed.&nbsp;(2003) and its study guide</td>
+</tr>
+</tbody>
+</table>
+<p><em>The data. A scaffold split keeps molecules that share a ring system in the same split, so the test molecules have ring systems the models never saw. Sources and further details are in the repository’s <a href="https://github.com/akey7/aliciadata-vision/blob/v1.1.0/figures_and_tables/RESULTS_TABLE.md">results table</a>.</em></p>
+</section>
+<section id="results" class="level2">
+<h2 class="anchored" data-anchor-id="results">Results</h2>
+<div id="fig-synthetic-examples" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Synthetic training renders per class and notation">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-synthetic-examples-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="fig01_synthetic_examples.png" class="img-fluid figure-img" alt="Synthetic training renders per class and notation">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-synthetic-examples-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: Synthetic training images, drawn at random: molecules with a benzene ring (top) and without (bottom), in both notations. The renderer also varies fonts, line widths, rotation, and margins.
+</figcaption>
+</figure>
+</div>
+<div id="fig-degradation-examples" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Clean renders and three random draws of the photo-like degradation">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-degradation-examples-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="fig02_degradation_examples.png" class="img-fluid figure-img" alt="Clean renders and three random draws of the photo-like degradation">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-degradation-examples-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3: The photo-like degradation used during training: a clean image and three random draws. Each draw applies a random subset of nine effects: grey paper and texture, uneven lighting, shadows, perspective, blur, sensor noise, JPEG compression, show-through from the back of the page, and stray text. Show-through can put a faint, mirrored benzene ring on an image without one, as on a real page; the label stays that of the drawn molecule.
+</figcaption>
+</figure>
+</div>
+<div id="fig-photo-gap" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Balanced accuracy on the synthetic test set and the photos">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-photo-gap-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="fig03_photo_gap.png" class="img-fluid figure-img" alt="Balanced accuracy on the synthetic test set and the photos">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-photo-gap-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;4: Balanced accuracy on the synthetic test set and on the 396 photos. The classical baselines barely beat chance (gradient boosting on HOG: 0.588 test, 0.557 photos). The small CNN learns the synthetic task (0.938) but scores 0.499 on the photos. ImageNet pretraining is what transfers: the fully fine-tuned ResNet-18 reaches 0.718 on the photos, while the same network trained from scratch stays at 0.504. Without degradation its five seeds disagree widely on the photos (SD 0.133); with degradation they agree (SD 0.011) and the mean rises to 0.876, a gain of 0.158 (95% CI 0.137 to 0.180) in the comparison I declared in advance. Baselines: one fitted model with a 95% CI. CNNs: mean of five seeds ± one SD.
+</figcaption>
+</figure>
+</div>
+<div id="fig-photo-confusion" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Photo confusion matrices of the five-seed majority votes">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-photo-confusion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="fig04_photo_confusion.png" class="img-fluid figure-img" alt="Photo confusion matrices of the five-seed majority votes">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-photo-confusion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;5: Photo confusion matrices of the five-seed majority votes. Most errors are false positives: photos without a benzene ring called “benzene”. Full fine-tuning makes 75 false positives and 5 false negatives; with degradation, 35 and 7, and 89.4% of the photos are right. The network trained from scratch calls nearly every photo “no ring” (181 false negatives).
+</figcaption>
+</figure>
+</div>
+<div id="fig-learning-curves" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Learning curves on the synthetic test set and the photos">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-learning-curves-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="fig05_learning_curves.png" class="img-fluid figure-img" alt="Learning curves on the synthetic test set and the photos">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-learning-curves-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;6: Balanced accuracy against the number of training molecules per class (mean of five seeds, 95% CI). Left, synthetic test set: averaged over the six sizes, pretraining beats training from scratch by 0.154 (95% CI 0.143 to 0.164). The gap is largest with little data (0.742 vs 0.535 at 50 molecules per class) and almost gone with the full set (0.965 vs 0.957). Right, photos: without degradation, scores stay near chance below the full set. With degradation, 250 molecules per class already reach 0.789, above full-data training without degradation (0.718), and 500 reach 0.856.
+</figcaption>
+</figure>
+</div>
+<div id="fig-gradcam-scores" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Grad-CAM localization scores">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-gradcam-scores-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="fig06_gradcam_scores.png" class="img-fluid figure-img" alt="Grad-CAM localization scores">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-gradcam-scores-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;7: Where the networks look (Grad-CAM). Left, 840 synthetic test images with a benzene ring: the share of the attention map inside the ring is 0.133 without degradation and 0.145 with it, about three times the ring’s share of the image (4.6%). The gain, 0.011 (95% CI 0.010 to 0.012), is small but was the comparison I declared in advance. With randomized weights it falls to 0.034, so the maps depend on what the network learned. Right, photos: the share of attention in the image’s border band, which covers 51.5% of the image. For correct “benzene” calls it is 0.384 without degradation and 0.277 with it, so the degraded-trained model looks more at the middle of the photo and less at the edges.
+</figcaption>
+</figure>
+</div>
+<div id="fig-gradcam-examples" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Grad-CAM overlays on synthetic test images, model trained with degradation">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-gradcam-examples-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="fig07_gradcam_examples_resnet18_full_mixed_degrade.png" class="img-fluid figure-img" alt="Grad-CAM overlays on synthetic test images, model trained with degradation">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-gradcam-examples-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;8: Grad-CAM maps of the model trained with degradation, on randomly chosen synthetic test images with a benzene ring (ring outlined). The maps are coarse, a 7 × 7 grid, so they show which region drove the decision, not which bond.
+</figcaption>
+</figure>
+</div>
+<div id="fig-robustness-curves" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Balanced accuracy against corruption severity">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-robustness-curves-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="fig08_robustness_curves.png" class="img-fluid figure-img" alt="Balanced accuracy against corruption severity">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-robustness-curves-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;9: Robustness on the synthetic test set. Each panel is one corruption at increasing severity; dashed lines are the clean scores (0.965 and 0.971). Corruptions marked * resemble an effect in the training degradation. On the corruptions that do not, training with degradation still helps: 0.911 vs 0.878 on average, a gain of 0.033 (95% CI 0.030 to 0.036) in the comparison I declared in advance, much of it from salt-and-pepper noise (0.825 vs 0.663). Heavy line thickening fills the rings into solid blobs, so both models fail there.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="analysis" class="level2">
+<h2 class="anchored" data-anchor-id="analysis">Analysis</h2>
+<div id="fig-error-categories" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Photo errors by error category. Note the x-axes are on different scales in the left plot versus the right plot.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-error-categories-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="fig10_error_categories.png" class="img-fluid figure-img" alt="Photo errors by error category. Note the x-axes are on different scales in the left plot versus the right plot.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-error-categories-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;10: Photo errors by error category. Note the x-axes are on different scales in the left plot versus the right plot.
+</figcaption>
+</figure>
+</div>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Error category</th>
+<th>Full: FP</th>
+<th>Full: FN</th>
+<th>Full + degradation: FP</th>
+<th>Full + degradation: FN</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>ring_adjacent_label</code></td>
+<td>42</td>
+<td>1</td>
+<td>25</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td><code>unusual_depiction</code></td>
+<td>17</td>
+<td>1</td>
+<td>3</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td><code>other</code></td>
+<td>16</td>
+<td>0</td>
+<td>7</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td><code>poor_photo_quality</code></td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>5</td>
+</tr>
+<tr class="odd">
+<td><code>close_up_scale</code></td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td><strong>Total</strong></td>
+<td><strong>75</strong></td>
+<td><strong>5</strong></td>
+<td><strong>35</strong></td>
+<td><strong>7</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Photos wrong under either vote: 92. Wrong under both: 30; wrong only without degradation (fixed): 50; wrong only with degradation (new): 12.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Error category</th>
+<th>Wrong in both</th>
+<th>Fixed</th>
+<th>New</th>
+<th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>ring_adjacent_label</code></td>
+<td>19</td>
+<td>24</td>
+<td>6</td>
+<td>49</td>
+</tr>
+<tr class="even">
+<td><code>unusual_depiction</code></td>
+<td>3</td>
+<td>15</td>
+<td>1</td>
+<td>19</td>
+</tr>
+<tr class="odd">
+<td><code>other</code></td>
+<td>5</td>
+<td>11</td>
+<td>2</td>
+<td>18</td>
+</tr>
+<tr class="even">
+<td><code>poor_photo_quality</code></td>
+<td>2</td>
+<td>0</td>
+<td>3</td>
+<td>5</td>
+</tr>
+<tr class="odd">
+<td><code>close_up_scale</code></td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p>I went through all 92 photos that either fully fine-tuned model got wrong and gave each one error category. <code>ring_adjacent_label</code> is any error where lines and/or letters sit close to a ring, benzene or not; my review suggested that this clutter confuses the CNNs. The other categories are an unusual drawing style, a close-up where the ring is larger than any ring in training, a poor-quality photo, and other. Training with degradation cut the errors in most categories: <code>ring_adjacent_label</code> false positives fell from 42 to 25, <code>unusual_depiction</code> from 17 to 3, and <code>other</code> from 16 to 7. It also fixed 50 errors and introduced 12 new ones, and <code>poor_photo_quality</code> false negatives went from 2 to 5, although counts of false negatives this small (5 and 7) can’t be compared. Most false positives had text or lines near a ring (42 of 75, and 25 of 35), but I only categorized the errors, so I can’t say whether that feature is more common among errors than among correct photos; the shortcut is a hypothesis, not a tested result.</p>
+</section>
+<section id="discussion" class="level2">
+<h2 class="anchored" data-anchor-id="discussion">Discussion</h2>
+<p>Training on degraded synthetic data took me from 76% on these textbook photos in my 2025 project to 89% now. The two setups differ, so this is not a head-to-head comparison. The earlier model trained on 300 photos and was tested once on 110 others; the current models never saw a photo, were tested on all 396 photos (a subset of the earlier 410), and the 89% is a majority vote of five models (a single model averaged 88% balanced accuracy). The bigger lesson is what helped: ImageNet pretraining was needed to transfer to the photos at all, and degradation during training made that transfer large and stable across seeds.</p>
+<p>Some caveats. I chose full fine-tuning as the main model after I had seen its photo results, and I picked the degradation effects after a diagnostic had shown that the photos are much greyer than the renders. All photos come from one textbook and its study guide, and every benzene ring in them is drawn in Kekulé style, so I don’t know how well this carries over to other books or to circle notation. With about 400 photos, a 95% confidence interval on accuracy is roughly ±3–5 percentage points, so small differences between models on the photos are not meaningful. The full list of limitations, and ideas for what to try next, is in the repository’s <a href="https://github.com/akey7/aliciadata-vision/blob/v1.1.0/figures_and_tables/LIMITATIONS.md">limitations summary</a>.</p>
+</section>
+<section id="reproducability-and-source-code" class="level2">
+<h2 class="anchored" data-anchor-id="reproducability-and-source-code">Reproducability and Source Code</h2>
+<p>The code, configs, decision log, and figures for this post are in the <a href="https://github.com/akey7/aliciadata-vision">aliciadata-vision repository</a>, at the tagged release <a href="https://github.com/akey7/aliciadata-vision/tree/v1.1.0"><code>v1.1.0</code></a>. The textbook photos are copyrighted and not included; the installation guide explains how to assemble a comparable set.</p>
+<p><strong>AI Usage:</strong> I used <a href="../../posts/organicdl/index.html">my prior study</a> (manually conceived and coded by me) as a starting point for the project in this post. For this iteration, I used Claude Code as specified by this <a href="https://github.com/akey7/aliciadata-vision/blob/v1.1.0/CLAUDE.md"><code>CLAUDE.md</code></a>. I gave instructions regarding project goals, scope, and restrictions to Claude Code, which generated source code and the initial draft of this post. After that, I personally edited and finalized this post.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
